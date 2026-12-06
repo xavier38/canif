@@ -2,8 +2,8 @@
 
 <h1 align="center">Canif</h1>
 
-<p align="center"><b>Le couteau suisse de votre Mac : 35 outils dans une seule app, gratuite, en 7 langues. Moka est inclus.</b><br>
-Your Mac's Swiss army knife: 35 tools in one free app, in 7 languages. Moka is included.</p>
+<p align="center"><b>Le couteau suisse de votre Mac : 36 outils dans une seule app, gratuite, en 7 langues — dont un client VPN WireGuard et un convertisseur de fichiers. Moka est inclus.</b><br>
+Your Mac's Swiss army knife: 36 tools in one free app, in 7 languages — including a WireGuard VPN client and a file converter. Moka is included.</p>
 
 <p align="center">
 <a href="https://github.com/xavier38/canif/releases/latest/download/Canif.zip"><b>⬇︎ Télécharger / Download Canif.zip</b></a> ·
@@ -14,7 +14,13 @@ Your Mac's Swiss army knife: 35 tools in one free app, in 7 languages. Moka is i
 
 <p align="center"><img src="promo-fr.jpg?v=170" width="720" alt="Canif"></p>
 
-Version 1.8.1 · Mac Apple Silicon, macOS 14 ou plus récent · Apple Silicon Mac, macOS 14 or later
+Version 1.9.70 · Mac Apple Silicon, macOS 14 ou plus récent · Apple Silicon Mac, macOS 14 or later
+
+## Nouveautés 1.9 / What’s new
+
+Nouvel outil **VPN** : client WireGuard intégré pour démarrer et arrêter vos tunnels, importer ou coller vos configurations, avec données échangées, adresse IP et point de terminaison dans le menu et dans l'encoche. Outil **Convertir** nettement plus puissant : images, vidéos et sons (FFmpeg embarqué, aucun réglage), documents et Markdown ⇄ Word/HTML/EPUB (Pandoc), livres EPUB/MOBI/AZW3… (calibre), tableurs et présentations Excel/PowerPoint/ODS/ODP (LibreOffice) — les gros moteurs se téléchargent à la demande au premier usage, vérifiés et hors ligne ensuite. Système affiche le top 3 mémoire et processeur ; appli plus légère en tâche de fond.
+
+New **VPN** tool: built-in WireGuard client to start and stop your tunnels, import or paste your configurations, with data transferred, IP address and endpoint shown in the menu and the notch. Much more powerful **Convert** tool: images, video and audio (bundled FFmpeg, no setup), documents and Markdown ⇄ Word/HTML/EPUB (Pandoc), e-books EPUB/MOBI/AZW3… (calibre), spreadsheets and presentations Excel/PowerPoint/ODS/ODP (LibreOffice) — the large engines download on demand on first use, verified and then offline. System shows the top 3 memory and CPU users; lighter in the background.
 
 ## Nouveautés 1.8.1 / What’s new
 
