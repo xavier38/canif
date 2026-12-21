@@ -5,6 +5,22 @@
     <link>https://xavier38.github.io/canif/appcast.xml</link>
     <language>fr</language>
     <item>
+      <title>Canif 1.9.93</title>
+      <pubDate>Mon, 21 Dec 2026 07:35:01 +0100</pubDate>
+      <sparkle:version>202612210734</sparkle:version>
+      <sparkle:shortVersionString>1.9.93</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink xml:lang="fr">https://xavier38.github.io/canif/notes/1.9.93.fr.html</sparkle:releaseNotesLink>
+      <sparkle:releaseNotesLink>https://xavier38.github.io/canif/notes/1.9.93.en.html</sparkle:releaseNotesLink>
+      <sparkle:releaseNotesLink xml:lang="es">https://xavier38.github.io/canif/notes/1.9.93.es.html</sparkle:releaseNotesLink>
+      <sparkle:releaseNotesLink xml:lang="pt">https://xavier38.github.io/canif/notes/1.9.93.pt.html</sparkle:releaseNotesLink>
+      <sparkle:releaseNotesLink xml:lang="nl">https://xavier38.github.io/canif/notes/1.9.93.nl.html</sparkle:releaseNotesLink>
+      <sparkle:releaseNotesLink xml:lang="de">https://xavier38.github.io/canif/notes/1.9.93.de.html</sparkle:releaseNotesLink>
+      <sparkle:releaseNotesLink xml:lang="it">https://xavier38.github.io/canif/notes/1.9.93.it.html</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/xavier38/canif/releases/download/v1.9.93/Canif.zip"
+                 type="application/octet-stream" sparkle:edSignature="2+e6nL7CzYSsceF3C46EBybxkZvYhENC2i0e4o7z7vvOme84T3sBBcdU9NWXGNCf7h9uYubsK+nFRQPAKf/DCg==" length="32136873"/>
+    </item>
+    <item>
       <title>Canif 1.9.92</title>
       <pubDate>Mon, 21 Dec 2026 00:44:28 +0100</pubDate>
       <sparkle:version>202612210043</sparkle:version>
